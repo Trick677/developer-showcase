@@ -84,13 +84,13 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "Cight | Freelance developer" },
       {
         name: "description",
-        content: "Websites, web applications, and custom tools by Cight.",
+        content: "Websites, apps, Discord bots, webhooks and game assets by Cight.",
       },
       { name: "author", content: "Cight" },
       { property: "og:title", content: "Cight | Freelance developer" },
       {
         property: "og:description",
-        content: "Websites, web applications, and custom tools by Cight.",
+        content: "Websites, apps, Discord bots, webhooks and game assets by Cight.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

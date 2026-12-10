@@ -17,12 +17,12 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Cight builds websites, web applications, and custom tools. Get in touch at contact@cight.dev to discuss a freelance project.",
+          "Cight builds websites, apps, Discord bots, webhooks and game assets. Get in touch at contact@cight.dev to discuss a freelance project.",
       },
       { property: "og:title", content: "Cight | Freelance developer" },
       {
         property: "og:description",
-        content: "Websites, web applications, and custom tools by Cight.",
+        content: "Websites, apps, Discord bots, webhooks and game assets by Cight.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -82,7 +82,7 @@ function Portfolio() {
             <span className="availability">
               <span className="chip-dot" /> AVAILABLE FOR NEW PROJECTS
             </span>
-            <span>WEBSITES / APPS / CUSTOM TOOLS</span>
+            <span>WEBSITES / APPS / BOTS / GAME ASSETS</span>
           </div>
           <div className="hero-main">
             <div className="hero-copy">
@@ -92,8 +92,8 @@ function Portfolio() {
                 for <span className="serif-word">the web.</span>
               </h1>
               <p>
-                I’m Cight, a developer. I make websites, applications,
-                <br className="desktop-break" /> and custom tools for people who need them.
+                I’m Cight, an independent developer. I build websites, apps, Discord bots,
+                <br className="desktop-break" /> webhooks and game assets for clients.
               </p>
               <div className="hero-actions">
                 <a className="button-dark" href="#work">
@@ -212,20 +212,20 @@ function Portfolio() {
           <span className="section-number">02 / ABOUT</span>
           <div className="about-content">
             <h2 id="about-title">
-              I like figuring out
+              Reliable software,
               <br />
-              how to <span className="serif-word">make things.</span>
+              <span className="serif-word">built to last.</span>
             </h2>
             <div className="about-columns">
               <p>
-                I’m a developer who likes working on different kinds of projects. A business
-                website, an app, a tool for a repetitive task. I’m interested in the problem as much
-                as the code.
+                I’m an independent developer working on websites, applications, Discord bots,
+                webhooks and game assets. Every project starts with a clear scope and ends with
+                clean, documented work you can rely on.
               </p>
               <div>
                 <p>
-                  If you have an idea, tell me what you need it to do. We can work out what to build
-                  and where to start.
+                  Share your requirements and timeline. You’ll get a straightforward assessment of
+                  what it takes to build, and a fixed plan before work begins.
                 </p>
                 <a className="text-link" href="mailto:contact@cight.dev">
                   Write to me <ArrowUpRight size={17} />
@@ -265,6 +265,16 @@ function Portfolio() {
                 title: "Custom tools",
                 text: "A script, an integration, or a small application to handle a specific task.",
                 detail: "Automation & integrations",
+              },
+              {
+                title: "Discord bots & webhooks",
+                text: "Moderation, utility and community bots, plus webhooks that connect Discord to your services.",
+                detail: "Bots & integrations",
+              },
+              {
+                title: "Game assets",
+                text: "Assets for games and game projects, delivered ready to drop into your build.",
+                detail: "Assets & content",
               },
             ].map((item, index) => (
               <div className="service-row" key={item.title}>
