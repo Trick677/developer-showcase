@@ -45,3 +45,7 @@ Common findings:
   handler.
 - Component defined inside a component: move it to module level.
 - File over 600 lines: move a component, hook or helper into its own file.
+
+## Project rules
+- Portfolio projects live in `src/lib/projects.ts`; the Work section shows an empty state while the list is empty, so content edits never touch the page layout.
+- Site styling uses the hand-written classes in `src/styles.css` (not Tailwind utilities) to match the original design; keep text at 11px or larger for readability.
